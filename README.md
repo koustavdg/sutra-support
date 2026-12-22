@@ -1,7 +1,7 @@
 # Sutra: eBook & Comic Reader — Support
 
-This is the public support tracker for **Sutra: eBook & Comic Reader** ([sutra-reader.com](https://sutra-reader.com/))
-is for iPhone, iPad and Android that connects to Kavita, Komga, Calibre, WebDAV and
+This is the public support tracker for **Sutra: eBook & Comic Reader** ([sutra-reader.com](https://sutra-reader.com/)),
+a reader for iPhone, iPad and Android that connects to Kavita, Komga, Calibre, WebDAV and
 OPDS libraries and Project Gutenberg.
 
 Get it on the [App Store](https://apps.apple.com/ca/app/sutra-ebook-reader/id6780096864) or
